@@ -57,11 +57,11 @@ CREATE TABLE Result (
 
 INSERT INTO Student (FullName, BirthDate, Email)
 VALUES
-('Nguyen Van A', '2003-01-10', 'a@gmail.com'),
-('Tran Thi B', '2002-03-15', 'b@gmail.com'),
-('Le Van C', '2001-07-20', 'c@gmail.com'),
-('Pham Thi D', '2003-11-08', 'd@gmail.com'),
-('Hoang Van E', '2002-05-30', 'e@gmail.com');
+('DAM VIET A', '2003-01-10', 'a@gmail.com'),
+('DAM VIET B', '2002-03-15', 'b@gmail.com'),
+('DAM VIET C', '2001-07-20', 'c@gmail.com'),
+('DAM VIET D', '2003-11-08', 'd@gmail.com'),
+('DAM VIET E', '2002-05-30', 'e@gmail.com');
 
 INSERT INTO Instructor (FullName, Email)
 VALUES
